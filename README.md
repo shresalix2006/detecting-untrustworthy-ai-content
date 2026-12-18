@@ -1,5 +1,4 @@
-# detecting-untrustworthy-ai-content
-<p align="center"><img src="assets/banner.png" alt="Detecting Untrustworthy AI Content" width="100%"></p>
+   # Detecting-untrustworthy-ai-content
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
